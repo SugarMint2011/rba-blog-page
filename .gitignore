@@ -1,0 +1,8 @@
+# Local IDE/tool settings
+.claude/
+.playwright-mcp/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

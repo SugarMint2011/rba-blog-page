@@ -1,0 +1,87 @@
+# ============================================
+# BLOG CONFIGURATION FILE
+# ============================================
+# Duplicate this file for each new blog post.
+# Fill in all values below, then use Claude Code
+# to generate the final index.html from blog-template.html.
+#
+# Lines starting with # are comments and are ignored.
+# Multi-line values (ARTICLE_CONTENT, FAQ_SCHEMA_ITEMS, etc.)
+# should be provided as separate HTML files or pasted inline.
+# ============================================
+
+# --- Core Page Metadata ---
+BLOG_TITLE=Should You Fix Your Home Loan Rate? What the February 2026 RBA Rate Hike Means
+META_DESCRIPTION=The RBA raised rates to 3.85% in February 2026 and more hikes may follow. Here's how to decide between fixed and variable home loan rates, which fixed term to choose, and what to watch next.
+META_KEYWORDS=should I fix my home loan, fixed vs variable home loan 2026, RBA rate hike February 2026, best fixed rate term Australia, RBA cash rate 3.85%, fixed rate home loan Australia, will interest rates go up again 2026, mortgage broker Sydney, APRA DTI limits 2026, Help to Buy scheme
+CANONICAL_URL=https://mintmoney.com.au/blog/rba-rate-hike-february-2026-fix-or-variable
+
+# --- Article Display ---
+ARTICLE_HEADLINE=Should You Fix Your Home Loan Rate? What the February 2026 RBA Rate Hike Actually Means for Your Mortgage
+BREADCRUMB_SHORT_TITLE=Should You Fix Your Home Loan Rate?
+ARTICLE_CATEGORY=Interest Rates & Strategy
+BREADCRUMB_CATEGORY_SLUG=interest-rates-strategy
+READING_TIME=10
+
+# --- Hero Image ---
+HERO_IMAGE_URL=https://www.mintmoney.com.au/wp-content/uploads/2026/03/hero_image-scaled.jpeg
+HERO_IMAGE_ALT=Australian suburban home with green landscaping representing property and mortgage decisions
+
+# --- Author ---
+AUTHOR_NAME=Johnny Sukkar
+AUTHOR_INITIALS=JS
+AUTHOR_ROLE=Principal Broker, Mint Money | ACL 389328
+AUTHOR_JOB_TITLE=Principal Broker
+
+# --- Dates ---
+PUBLISH_DATE=March 2026
+PUBLISH_DATE_ISO=2026-03-01
+
+# --- Schema Keywords (JSON array items, quoted and comma-separated) ---
+SCHEMA_KEYWORDS="RBA rate hike", "fixed vs variable", "home loan rates 2026", "mortgage broker Sydney"
+
+# --- Lead Magnet ---
+LEAD_MAGNET_TITLE=The Smart Borrower's Guide — 5 Golden Rules For Your Home Loan
+LEAD_MAGNET_DESCRIPTION=Free guide, straight to your inbox.
+LEAD_MAGNET_BUTTON_TEXT=Send Me the Free Guide
+LEAD_MAGNET_PDF_URL=https://www.mintmoney.com.au/wp-content/uploads/2026/03/5-Golden-Rules-For-Your-Home-Loan_v1.pdf
+LEAD_MAGNET_SOURCE=rba-blog-lead-magnet
+LEAD_MAGNET_TAGS='RBA-Blog-Lead-Magnet', '5-Golden-Rules'
+LEAD_MAGNET_SLUG=5-golden-rules
+
+# --- GHL Webhook ---
+GHL_WEBHOOK_URL=https://services.leadconnectorhq.com/hooks/d0zMkYHDjtvEXSeGlbn4/webhook-trigger/3a647823-e066-4d74-8815-2e9b1bab28f1
+
+# --- Multi-line Content (provide as separate files or paste inline) ---
+
+# TOC_ITEMS — Table of contents list items (HTML)
+# Example:
+#   <li><a href="#short-version" class="toc-link">The Short Version</a></li>
+#   <li><a href="#what-rba-did" class="toc-link">What Did the RBA Do?</a></li>
+#   <li><a href="#rates-go-up" class="toc-link">Will Rates Go Up Again?</a></li>
+#   <li><a href="#fixed-vs-variable" class="toc-link">Fixed vs Variable</a></li>
+#   <li><a href="#which-fixed-term" class="toc-link">Which Fixed Term?</a></li>
+#   <li><a href="#repayment-reality-check" class="toc-link">Repayment Reality Check</a></li>
+#   <li><a href="#property-investors" class="toc-link">Property Investors</a></li>
+#   <li><a href="#first-home-buyers" class="toc-link">First Home Buyers</a></li>
+#   <li><a href="#what-to-do" class="toc-link">What Should You Do?</a></li>
+#   <li><a href="#faq" class="toc-link">FAQ</a></li>
+
+# ARTICLE_CONTENT — Full article body HTML (all sections, FAQ accordion, inline lead magnet, CTAs)
+# For the RBA blog, this is the entire inner HTML of <article class="article-content">
+# from index.html. See index.html lines 1717-2151 for the complete content.
+
+# FAQ_SCHEMA_ITEMS — JSON-LD FAQ Question/Answer objects (comma-separated)
+# Each item follows this format:
+#   {
+#     "@type": "Question",
+#     "name": "Your question here?",
+#     "acceptedAnswer": {
+#       "@type": "Answer",
+#       "text": "Your answer here."
+#     }
+#   }
+
+# SOURCES_REFERENCES — Ordered list items for the Sources section (HTML <li> elements)
+# Example:
+#   <li>Reserve Bank of Australia, <a href="https://..." target="_blank" rel="noopener">Document Title</a></li>
