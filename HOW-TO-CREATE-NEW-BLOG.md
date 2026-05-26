@@ -1,3 +1,5 @@
+> ⚠️ **PROJECT ARCHIVED 26 May 2026 — see ARCHIVED.md**
+
 # How to Create a New Blog Post from the Template
 
 This guide walks you through creating a new Mint Money blog page using the reusable template system.
